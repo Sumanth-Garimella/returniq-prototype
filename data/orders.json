@@ -1,0 +1,67 @@
+{
+  "WM-001": {
+    "order_id": "WM-001",
+    "customer_name": "Sarah Johnson",
+    "customer_email": "sarah.j@email.com",
+    "item": "KitchenAid Classic Blender 5-Speed",
+    "category": "Kitchen Appliances",
+    "price": 89.99,
+    "quantity": 1,
+    "delivery_date": "2026-05-20",
+    "payment_method": "Visa ending in 4291",
+    "non_returnable": false,
+    "image": "🍹"
+  },
+  "WM-002": {
+    "order_id": "WM-002",
+    "customer_name": "Mike Torres",
+    "customer_email": "m.torres@email.com",
+    "item": "Sony WH-1000XM5 Headphones",
+    "category": "Electronics",
+    "price": 279.99,
+    "quantity": 1,
+    "delivery_date": "2026-02-28",
+    "payment_method": "Mastercard ending in 8823",
+    "non_returnable": false,
+    "image": "🎧"
+  },
+  "WM-003": {
+    "order_id": "WM-003",
+    "customer_name": "Priya Patel",
+    "customer_email": "priya.p@email.com",
+    "item": "Keurig K-Elite Coffee Maker",
+    "category": "Kitchen Appliances",
+    "price": 129.99,
+    "quantity": 1,
+    "delivery_date": "2026-05-25",
+    "payment_method": "PayPal",
+    "non_returnable": false,
+    "image": "☕"
+  },
+  "WM-004": {
+    "order_id": "WM-004",
+    "customer_name": "David Chen",
+    "customer_email": "d.chen@email.com",
+    "item": "Samsung 65\" QLED 4K Smart TV",
+    "category": "Electronics",
+    "price": 1199.99,
+    "quantity": 1,
+    "delivery_date": "2026-05-15",
+    "payment_method": "Visa ending in 7734",
+    "non_returnable": false,
+    "image": "📺"
+  },
+  "WM-005": {
+    "order_id": "WM-005",
+    "customer_name": "Emma Wilson",
+    "customer_email": "e.wilson@email.com",
+    "item": "Pool Chemical Starter Kit",
+    "category": "Hazardous Materials",
+    "price": 49.99,
+    "quantity": 1,
+    "delivery_date": "2026-05-28",
+    "payment_method": "Debit ending in 2290",
+    "non_returnable": true,
+    "image": "🧪"
+  }
+}

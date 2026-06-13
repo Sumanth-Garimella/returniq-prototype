@@ -1,0 +1,17 @@
+{
+  "return_window_days": 90,
+  "high_value_threshold": 500,
+  "non_returnable_categories": ["Hazardous Materials", "Digital Downloads", "Gift Cards"],
+  "return_reasons": {
+    "changed_mind": "Changed my mind",
+    "defective": "Item is defective or not working",
+    "wrong_item": "Received wrong item",
+    "damaged_shipping": "Damaged during shipping",
+    "not_as_described": "Item not as described"
+  },
+  "carriers": ["FedEx", "UPS", "USPS"],
+  "refund_methods": {
+    "original_payment": "Original payment method (3-5 business days)",
+    "walmart_credit": "Walmart store credit (instant)"
+  }
+}
